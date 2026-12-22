@@ -15,7 +15,7 @@
 - 제어기가 충돌을 감지해 로봇을 멈추면 웹과 HMI에 대기 사유를 알리고, 작업자 승인 후 ROS 2 서비스로 복구해 중단된 단계부터 재시도
 - 로봇 손목의 수직 힘 변화를 측정해 작업자가 혼합통 무게의 **50% 이상**을 **0.6초** 동안 받쳐 들면 그리퍼를 열도록 구현 (최소 지지력 3 N)
 
-[팀 저장소](https://github.com/kswoo02/R_D2) · [용기 확인 및 재검사](https://github.com/kswoo02/R_D2/blob/main/labper/src/labper/labper/full_test.py#L219-L266) · [충돌 복구](https://github.com/kswoo02/R_D2/blob/main/labper/src/labper/labper/collision.py) · [혼합통 전달](https://github.com/kswoo02/R_D2/blob/main/labper/src/labper/labper/handover.py)
+[프로젝트 소개 및 시연 영상](https://github.com/kswoo02/Labper/blob/main/README.md) · [임승우 개발 기록 및 시험 결과](https://github.com/kswoo02/Labper/blob/main/docs/임승우_개발기록.md)
 
 ### Smart Lab | 검체 분류·이송 자동화
 
