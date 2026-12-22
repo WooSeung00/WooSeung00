@@ -31,14 +31,15 @@
 
 ### HearAI | 실시간 수어·음성 감정 융합 번역
 
-**2025 · 3인 팀 프로젝트 · 2학기 팀장 · 음성 감정 분석 담당**
+**2025 · 3인 팀 프로젝트 · 2학기 팀장 · 음성 감정 분석 및 모델 통합**
 
 - 2학기 개발 일정과 역할 분담을 조율하고 기술 선정과 캡스톤디자인 최종 발표를 담당
-- 화자 101명의 음성 10,351개를 활용해 7가지 감정을 분류하는 CNN-GRU 모델 개발
+- 화자 100명의 음성 10,351건을 화자별로 나눠 7가지 감정을 분류하는 CNN-GRU 모델 개발
 - CNN-GRU 모델은 **테스트 정확도 68.51%**, 어텐션을 추가한 개선 모델은 **검증 정확도 86.9%** 기록
-- 모바일 배포를 위해 모델을 ONNX로 변환하고 INT8 양자화로 모델 크기를 **15.7MB에서 4.7MB로 축소**
+- HandBridge 웹 채팅에서 Whisper가 받아쓴 문장에 ONNX 모델의 감정 분석 결과를 함께 표시하도록 팀원과 통합
+- 별도 경량화 실험에서 GRU와 Linear 계층에 동적 INT8 양자화를 적용해 PyTorch 가중치를 **15.71 MiB에서 4.64 MiB로 축소**
 
-[1학기 저장소](https://github.com/2025HearAI/System) · [2학기 저장소](https://github.com/2025HearAIFall) · [음성 감정 분석 개발 기록](https://github.com/2025HearAIFall/System)
+[1학기 저장소](https://github.com/2025HearAI/System) · [2학기 저장소](https://github.com/2025HearAIFall) · [음성 감정 분석 개발 기록](https://github.com/2025HearAIFall/System) · [웹 통합 코드](https://github.com/2025HearAIFall/Model_pipeline)
 
 ## 🏆 Awards
 
